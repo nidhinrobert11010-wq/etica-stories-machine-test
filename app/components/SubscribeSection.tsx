@@ -24,7 +24,6 @@ export function SubscribeSection() {
       <div className="w-full bg-[#F4F4F5]">
         <div className="w-full max-w-[1320px] mx-auto px-5 sm:px-8 lg:px-14">
           <div className="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-14 lg:gap-20">
-            {/* Protruding Monochrome Portrait Image */}
             <div className="relative w-full max-w-[260px] sm:max-w-[270px] h-[290px] sm:h-[300px] rounded-[12px] overflow-hidden shrink-0 shadow-[0_12px_32px_rgba(0,0,0,0.12)] -mt-14 md:-mt-16 md:mb-12">
               <Image
                 src="/images/2d3f0fbf5451cf28e2302853af4206d01d025ca0.jpg"
@@ -35,7 +34,6 @@ export function SubscribeSection() {
               />
             </div>
 
-            {/* Subscribe Copy & Inline Form */}
             <div className="flex-1 w-full pb-12 pt-2 md:py-14">
               <h2
                 id="subscribe-heading"

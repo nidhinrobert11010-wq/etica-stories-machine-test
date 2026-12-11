@@ -95,7 +95,6 @@ export function TestimonialsSection() {
           </p>
         </div>
 
-        {/* Two Staggered Rows of Pill Testimonials */}
         <div className="mt-12 sm:mt-14 space-y-4 sm:space-y-5">
           <div className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-4 lg:gap-6 lg:-translate-x-10">
             {TOP_ROW_TESTIMONIALS.map((item) => (

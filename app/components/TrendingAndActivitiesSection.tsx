@@ -75,7 +75,7 @@ export function TrendingAndActivitiesSection({
       className="w-full bg-white pb-20 sm:pb-28 lg:pb-32 pt-4 sm:pt-8"
       aria-labelledby="trending-destinations-heading"
     >
-      {/* Shared SVG color filter to tint activity icons to warm tan-gold (#A68352) */}
+
       <svg
         width="0"
         height="0"
@@ -134,7 +134,6 @@ export function TrendingAndActivitiesSection({
               />
 
               <div className="relative z-10 p-4 sm:p-5">
-                {/* 3 decorative slide dots matching reference */}
                 <div
                   className="flex items-center justify-center gap-1.5 mb-2.5"
                   aria-hidden="true"

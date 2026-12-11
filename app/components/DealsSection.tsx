@@ -152,7 +152,6 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
       try {
         viewportRef.current.releasePointerCapture(e.pointerId);
       } catch {
-        // Pointer may already be released
       }
     }
 
@@ -175,7 +174,6 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
       className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] overflow-hidden flex flex-col justify-between bg-[#1c140e]"
       aria-labelledby="deals-heading"
     >
-      {/* Full-Bleed Autumn Park Background */}
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/f0e006c1fad33d30c5bfb36df7bc71dc95fdb962.jpg"
@@ -224,7 +222,7 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
         </div>
       </div>
 
-      {/* Bottom Slow Right-to-Left Interactive Draggable Cards */}
+
       <div
         ref={viewportRef}
         onMouseEnter={() => {
@@ -237,9 +235,8 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
         onPointerMove={handlePointerMove}
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
-        className={`relative z-10 w-full overflow-hidden pb-6 sm:pb-8 pt-12 select-none touch-pan-y ${
-          isGrabbing ? "cursor-grabbing" : "cursor-grab"
-        }`}
+        className={`relative z-10 w-full overflow-hidden pb-6 sm:pb-8 pt-12 select-none touch-pan-y ${isGrabbing ? "cursor-grabbing" : "cursor-grab"
+          }`}
       >
         <div ref={trackRef} className="flex w-max will-change-transform">
           {repeatedSlides.map((slide, index) => (
@@ -250,9 +247,8 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
                 if (suppressClickRef.current) return;
                 onPlanTrip({ destination: slide.title });
               }}
-              className={`mr-4 sm:mr-5 w-[330px] sm:w-[400px] lg:w-[430px] shrink-0 rounded-[12px] bg-[#2D241E]/55 backdrop-blur-md border border-white/15 p-3 sm:p-3.5 shadow-[0_8px_28px_rgba(0,0,0,0.35)] flex items-center gap-3.5 sm:gap-4 text-left transition-colors duration-200 hover:bg-[#2D241E]/75 hover:border-white/30 ${
-                isGrabbing ? "cursor-grabbing" : "cursor-grab"
-              }`}
+              className={`mr-4 sm:mr-5 w-[330px] sm:w-[400px] lg:w-[430px] shrink-0 rounded-[12px] bg-[#2D241E]/55 backdrop-blur-md border border-white/15 p-3 sm:p-3.5 shadow-[0_8px_28px_rgba(0,0,0,0.35)] flex items-center gap-3.5 sm:gap-4 text-left transition-colors duration-200 hover:bg-[#2D241E]/75 hover:border-white/30 ${isGrabbing ? "cursor-grabbing" : "cursor-grab"
+                }`}
             >
               <div className="relative w-[104px] h-[98px] sm:w-[126px] sm:h-[114px] rounded-[8px] overflow-hidden shrink-0">
                 <Image

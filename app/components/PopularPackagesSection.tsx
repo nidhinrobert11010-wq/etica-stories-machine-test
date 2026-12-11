@@ -120,13 +120,12 @@ export function PopularPackagesSection({
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
               />
 
-              {/* Bottom readability gradient */}
+
               <div
                 className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/15 pointer-events-none"
                 aria-hidden="true"
               />
 
-              {/* Top-Right Duration Badge */}
               <div className="relative z-10 flex justify-end">
                 <span className="inline-flex items-center rounded-full bg-white/30 backdrop-blur-md border border-white/25 px-3.5 py-1 text-[11px] font-medium text-white shadow-sm">
                   {pkg.duration}
