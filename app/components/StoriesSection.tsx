@@ -142,7 +142,6 @@ export function StoriesSection() {
           </p>
         </div>
 
-        {/* Scroll-Animated Sticky Overlap Card Stack */}
         <div className="relative flex flex-col gap-12 sm:gap-16 lg:gap-20 pb-10 sm:pb-16">
           {STORIES.map((story, index) => {
             const isExpanded = expandedTitle === story.title;
@@ -199,9 +198,8 @@ export function StoriesSection() {
                       <span>{isExpanded ? "Show Less" : "View More"}</span>
                       <FiChevronRight
                         size={15}
-                        className={`transition-transform duration-200 ${
-                          isExpanded ? "rotate-90" : ""
-                        }`}
+                        className={`transition-transform duration-200 ${isExpanded ? "rotate-90" : ""
+                          }`}
                         aria-hidden="true"
                       />
                     </button>

@@ -192,7 +192,6 @@ export function DealsSection({ onPlanTrip }: DealsSectionProps) {
         />
       </div>
 
-      {/* Top-Left Offer Heading & Book Now CTA */}
       <div className="relative z-10 w-full max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-14 pt-16 sm:pt-24 lg:pt-28">
         <p className="font-sans text-[13.5px] sm:text-[15px] font-normal text-white/95 drop-shadow-sm">
           Up to 40% Off on Holiday Packages

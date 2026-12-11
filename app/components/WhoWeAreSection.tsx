@@ -31,7 +31,6 @@ const TOTAL_LENGTH = FULL_TEXT.length;
 
 function getCharDelay(index: number): number {
   const ch = FULL_TEXT[index - 1] ?? "";
-  // Alternate slow and fast bursts every 10 characters
   const isSlowBurst = Math.floor(index / 10) % 2 === 0;
   const baseDelay = isSlowBurst ? 85 : 22;
   const microJitter = ((index * 17) % 5) * 4;
@@ -138,7 +137,6 @@ export function WhoWeAreSection() {
             </button>
           </div>
 
-          {/* Right Column Editorial Typing Copy & Overlapping Circles */}
           <div className="md:col-span-9">
             <div className="relative">
               <div

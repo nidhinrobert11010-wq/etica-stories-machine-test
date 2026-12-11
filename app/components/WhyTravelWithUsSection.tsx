@@ -79,7 +79,6 @@ export function WhyTravelWithUsSection() {
           </p>
         </div>
 
-        {/* 3x2 Feature Grid with Hairline Dividers */}
         <div className="mt-14 sm:mt-16 why-travel-grid">
           {FEATURES.map(({ title, description, Icon, strokeWidth }) => (
             <div
